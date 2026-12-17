@@ -15,7 +15,8 @@ If you use this project, please cite:
   author    = {Sanghyu Yoon and Dongmin Kim and Suhee Yoon and Ye Seul Sim and Seungdong Yoa and Hye-Seung Cho and Soonyoung Lee and Hankook Lee and Woohyung Lim},
   booktitle = {The Fourteenth International Conference on Learning Representations},
   year      = {2026},
-  url       = {https://openreview.net/forum?id=UFwgg44VZq}
+  pages     = {15173--15200},
+  url       = {https://proceedings.iclr.cc/paper_files/paper/2026/hash/19ba2b9448d5de25826f6eb408dab194-Abstract-Conference.html}
 }
 ```
 {% endraw %}
